@@ -1,0 +1,380 @@
+1
+00:00:00,000 --> 00:00:03,280
+Hey everyone, I hope you are safe and doing good.
+
+2
+00:00:03,280 --> 00:00:06,720
+So in the series of learning C++ programming language, in the previous video we have seen
+
+3
+00:00:06,720 --> 00:00:09,040
+what is vector of pairs, right?
+
+4
+00:00:09,040 --> 00:00:13,080
+I hope that is clear to you guys because based on that only we will be discussing one coding
+
+5
+00:00:13,080 --> 00:00:15,200
+exercise in this video, right?
+
+6
+00:00:15,200 --> 00:00:17,440
+It's not tough, simple one.
+
+7
+00:00:17,440 --> 00:00:18,440
+What is this exercise?
+
+8
+00:00:18,440 --> 00:00:19,440
+Let's see.
+
+9
+00:00:19,440 --> 00:00:25,240
+You are given a vector of size n which holds pair of integers, pair of integers, right?
+
+10
+00:00:25,680 --> 00:00:31,280
+Now you have to calculate some of the second element of these pairs, second element of
+
+11
+00:00:31,280 --> 00:00:32,280
+these pairs, right?
+
+12
+00:00:32,280 --> 00:00:36,680
+It means 2 plus 10 plus minus 4.
+
+13
+00:00:36,680 --> 00:00:39,680
+You have to calculate this thing, right?
+
+14
+00:00:39,680 --> 00:00:42,760
+I hope you are getting the problem statement, right?
+
+15
+00:00:42,760 --> 00:00:44,760
+And it's not tough.
+
+16
+00:00:44,760 --> 00:00:52,600
+You have to just access the second element of the pairs within this vector, right?
+
+17
+00:00:52,600 --> 00:00:53,600
+I hope you can do this.
+
+18
+00:00:53,960 --> 00:00:56,200
+Now you have to pause the video and try this out.
+
+19
+00:00:56,200 --> 00:01:01,720
+So let's create a new file and we are going to solve this now.
+
+20
+00:01:01,720 --> 00:01:06,760
+So now first take the vector which is given vector of pair, not vector, it's vector of
+
+21
+00:01:06,760 --> 00:01:11,880
+pair having integer value, both integer value, right?
+
+22
+00:01:11,880 --> 00:01:20,760
+Okay, now let's suppose we have vector v and the values given are first is 1, 2, right?
+
+23
+00:01:20,760 --> 00:01:25,480
+So how to access second element from these pairs?
+
+24
+00:01:25,480 --> 00:01:27,640
+So obviously we have to trace the vector first.
+
+25
+00:01:27,640 --> 00:01:31,080
+First element of the vector is 1, 2.
+
+26
+00:01:31,080 --> 00:01:34,080
+This is first element having a pair, means pair means two values.
+
+27
+00:01:34,080 --> 00:01:40,840
+This is second element of vector, means v of 0, at 0th index we have this pair, at one
+
+28
+00:01:40,840 --> 00:01:44,880
+index we have this pair, at second index we have this pair.
+
+29
+00:01:44,880 --> 00:01:48,280
+Every index we are having two values because we have a pair, right?
+
+30
+00:01:48,280 --> 00:01:49,280
+Okay.
+
+31
+00:01:49,280 --> 00:01:53,600
+Now with the help of four loops, let's trace this one first.
+
+32
+00:01:53,600 --> 00:01:56,720
+First element, then second element of vector, then third element of vector.
+
+33
+00:01:56,720 --> 00:02:01,360
+If we got the first element of the vector like one, two pair, then within that we can
+
+34
+00:02:01,360 --> 00:02:03,680
+access this two.
+
+35
+00:02:03,680 --> 00:02:05,520
+Dot second keyword we have, right?
+
+36
+00:02:05,520 --> 00:02:11,400
+Dot first and dot second, this is how we are going to access elements of pair, right?
+
+37
+00:02:11,400 --> 00:02:19,200
+So here let's take, first obviously we will take variable sum in which we are going to
+
+38
+00:02:19,200 --> 00:02:25,120
+store the sum and let's initialize it with 0 so that it will not take any value.
+
+39
+00:02:25,120 --> 00:02:27,320
+Simply we take a variable.
+
+40
+00:02:27,320 --> 00:02:32,120
+This is what you can say traditional way of using for loop, like a variable initialize
+
+41
+00:02:32,120 --> 00:02:36,640
+it with 0 and this i would be less than till vector size.
+
+42
+00:02:36,640 --> 00:02:42,560
+So we have a function here, in vector dot size to calculate the size automatically it
+
+43
+00:02:42,560 --> 00:02:47,920
+will calculate the size, then plus plus i or i plus plus.
+
+44
+00:02:47,920 --> 00:02:51,040
+And within this you have to do what?
+
+45
+00:02:51,040 --> 00:02:59,800
+You have to access now from V of i, from V of i, now V of 0 means this first element,
+
+46
+00:02:59,800 --> 00:03:01,560
+but you have to access only two.
+
+47
+00:03:01,560 --> 00:03:09,760
+So V of i dot second because one two is pair, first element of pair is one, second element
+
+48
+00:03:09,760 --> 00:03:10,760
+is two.
+
+49
+00:03:10,760 --> 00:03:13,680
+So dot second i want to access, right?
+
+50
+00:03:13,680 --> 00:03:19,320
+So the second element of all the pairs and just add this two into sum.
+
+51
+00:03:19,320 --> 00:03:24,760
+So sum equal to sum plus V of i dot second.
+
+52
+00:03:24,760 --> 00:03:29,920
+I hope you got why I have written this line or we can simply write down if you use that
+
+53
+00:03:29,920 --> 00:03:35,520
+short end operator then sum plus equal to V of i dot second, right?
+
+54
+00:03:35,520 --> 00:03:36,800
+I hope it works.
+
+55
+00:03:36,920 --> 00:03:42,480
+Okay, first obviously you have to now print that sum.
+
+56
+00:03:42,480 --> 00:03:49,680
+So let's print simply sum and returns you, okay?
+
+57
+00:03:49,680 --> 00:03:54,280
+Let's run this and see what output you are getting now, 8.
+
+58
+00:03:54,280 --> 00:03:59,640
+So see 10 plus 2, 12 minus 4, it's 8, right?
+
+59
+00:03:59,640 --> 00:04:01,680
+Okay, it's working fine.
+
+60
+00:04:01,680 --> 00:04:06,680
+If you don't use this kind of loop we can use that range based for loop also, all right?
+
+61
+00:04:06,680 --> 00:04:10,040
+For that what we will do?
+
+62
+00:04:10,040 --> 00:04:12,080
+That is I guess very simple.
+
+63
+00:04:12,080 --> 00:04:19,000
+Just write down this auto keyword auto and any variable name, suppose I am taking element
+
+64
+00:04:19,000 --> 00:04:23,480
+and from which range, which container I am going to take the elements from V, from this
+
+65
+00:04:23,480 --> 00:04:26,800
+vector V, right?
+
+66
+00:04:26,800 --> 00:04:31,920
+So it means from vector V one by one all the elements would be stored in this variable.
+
+67
+00:04:31,920 --> 00:04:37,360
+So first this one, two, this pair would be stored in this element.
+
+68
+00:04:37,360 --> 00:04:43,160
+I mean in this variable, variable name is element or we can take n, any small name we
+
+69
+00:04:43,160 --> 00:04:46,600
+can take n in this variable n, one, two.
+
+70
+00:04:46,600 --> 00:04:53,280
+From this n I want to access second element of the pair because this one, two is pair
+
+71
+00:04:53,280 --> 00:04:57,160
+because first element of the vector is pair, second element is also a pair, obviously it
+
+72
+00:04:57,160 --> 00:05:00,240
+is vector of pairs, right?
+
+73
+00:05:00,240 --> 00:05:06,760
+So this time what you can do, sum is equal to sum plus.
+
+74
+00:05:06,760 --> 00:05:08,960
+Now from this n you have to access.
+
+75
+00:05:08,960 --> 00:05:12,080
+Now in n we have this pair, one, two.
+
+76
+00:05:12,080 --> 00:05:19,320
+So n dot second and semicolon, right?
+
+77
+00:05:19,320 --> 00:05:24,480
+You know, no need to worry about the size and all like this.
+
+78
+00:05:24,480 --> 00:05:29,840
+So I like this loop in this, you know range based for loop.
+
+79
+00:05:30,280 --> 00:05:35,560
+Let's print sum and let's run this and see if we are getting same output or not.
+
+80
+00:05:35,560 --> 00:05:37,560
+Yeah, we are getting it, right?
+
+81
+00:05:37,560 --> 00:05:39,640
+I hope you have done this exercise, right?
+
+82
+00:05:39,640 --> 00:05:41,040
+It's not so much stuff.
+
+83
+00:05:41,040 --> 00:05:47,200
+So try out different, different exercises on the vectors, pairs and vector of pairs, right?
+
+84
+00:05:47,200 --> 00:05:51,800
+In the next video we will see most probably nesting of vectors, like array of vectors
+
+85
+00:05:51,800 --> 00:05:53,480
+and vector of vectors.
+
+86
+00:05:53,480 --> 00:05:57,240
+What is the difference between these two things because these are very confusing, array of
+
+87
+00:05:57,240 --> 00:05:59,520
+vectors and vector of vectors.
+
+88
+00:05:59,520 --> 00:06:01,800
+So this thing we will be discussing in the next video, right?
+
+89
+00:06:01,800 --> 00:06:07,240
+You please try out different, different exercises based on whatever topic we are going, we are
+
+90
+00:06:07,240 --> 00:06:13,840
+covering in this, in this course because for me it's not possible to, you know, cover all
+
+91
+00:06:13,840 --> 00:06:20,600
+the, or you know, discuss all the exercises on all the topics.
+
+92
+00:06:20,600 --> 00:06:26,520
+One or two exercise I can discuss but I'll, I'm not trying to cover all the, you know,
+
+93
+00:06:26,520 --> 00:06:29,920
+that concept or theory part in DT, right?
+
+94
+00:06:29,920 --> 00:06:32,040
+But for now I guess that's it for this video.
+
+95
+00:06:32,040 --> 00:06:34,520
+Now I'll see you in the next video, till then bye-bye, take care.
+

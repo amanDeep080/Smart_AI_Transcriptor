@@ -1,0 +1,156 @@
+1
+00:00:00,000 --> 00:00:12,080
+Hello everyone and welcome back. Till the previous session we have learnt quite a few
+
+2
+00:00:12,080 --> 00:00:18,920
+instruction types of the data transfer instructions group. Now with those we already have covered
+
+3
+00:00:18,920 --> 00:00:25,080
+various opcodes which are in that particular group. Now if you have gone through our previous
+
+4
+00:00:25,080 --> 00:00:30,360
+sessions I have been telling you that at a point of time in our due course I will tell
+
+5
+00:00:30,360 --> 00:00:37,080
+you how the opcodes for a particular instruction is formed. Well this session is going to be
+
+6
+00:00:37,080 --> 00:00:43,320
+an introduction to that and today we are going to learn about the register codes in 8085
+
+7
+00:00:43,320 --> 00:00:49,120
+microprocessor. So without any further ado let's get to learning. Coming to the topic
+
+8
+00:00:49,120 --> 00:00:54,520
+that we are going to cover in this session today just like I announced earlier we are
+
+9
+00:00:54,520 --> 00:01:00,600
+going to learn about the register codes in 8085 microprocessor. Now before we proceed
+
+10
+00:01:00,600 --> 00:01:06,440
+ahead and study about the register codes in 8085 microprocessor let me explain what is
+
+11
+00:01:06,440 --> 00:01:12,360
+the need for this and for that I would like to take you back to the study of the memory
+
+12
+00:01:12,360 --> 00:01:21,600
+of 8085 microprocessor. We already know within the 8085 microprocessor the pence 28 to 21
+
+13
+00:01:21,600 --> 00:01:29,520
+and 19 to 12 that is essentially the address bus or in other words the pence a15 to a8
+
+14
+00:01:29,520 --> 00:01:40,960
+and a d7 to a d0 using these 16 pins within the memory we can access 65536 locations and
+
+15
+00:01:40,960 --> 00:01:48,240
+how is that possible? This is possible because these all pins are parallel and these are
+
+16
+00:01:48,240 --> 00:01:54,040
+responsible for the 16 bit addresses which will be sent to the address decoder of the
+
+17
+00:01:54,040 --> 00:02:06,280
+memory right? So using 16 bits we are able to address 65536 locations or in general 64k
+
+18
+00:02:06,280 --> 00:02:13,040
+locations. Similar to this for the registers that we have in our 8085 microprocessor which
+
+19
+00:02:13,040 --> 00:02:20,000
+are actually accessible to the programmers we can also address them. Now notice we have
+
+20
+00:02:20,000 --> 00:02:26,760
+got six gprs and one special purpose register that is the accumulator. So clearly seven
+
+21
+00:02:26,760 --> 00:02:32,640
+registers which are accessible to the programmer at the first part. Now in order to address
+
+22
+00:02:32,640 --> 00:02:40,000
+seven registers how many bits should we require? Well for that three bit space will suffice
+
+23
+00:02:40,000 --> 00:02:45,400
+because using three bits we are going to have eight different patterns starting from
+
+24
+00:02:45,400 --> 00:02:58,480
+0000001 till 111. Now using these eight sequences we can refer to the different registers and
+
+25
+00:02:58,480 --> 00:03:09,800
+that is followed in the 8085 microprocessor. For the gprs the sequences like 0000001 0010
+
+26
+00:03:10,160 --> 00:03:21,360
+1100 and 101 these specify the registers BCDEH and L. Coming to the special purpose accumulator
+
+27
+00:03:21,360 --> 00:03:30,320
+register the code 111 specifies it. Now notice after assigning seven different sequences
+
+28
+00:03:30,320 --> 00:03:39,040
+to these registers we are still left with one sequence. Now until didn't waste it. We
+
+29
+00:03:39,080 --> 00:03:45,760
+already have seen using the HL register pair we can refer to any memory location and for
+
+30
+00:03:45,760 --> 00:03:56,520
+that we use the alphabet M. Similarly the sequence 110 is used to refer M. So it was
+
+31
+00:03:56,520 --> 00:04:04,200
+smart of Intel right? So it used codes for the registers and along with the gprs and
+
+32
+00:04:04,200 --> 00:04:11,320
+the SPR accumulator it also specified one sequence for M that is the memory location
+
+33
+00:04:11,320 --> 00:04:19,800
+which is going to be pointed by the HL register pair. So using these register codes the registers
+
+34
+00:04:19,800 --> 00:04:27,000
+are referred in the 8085 microprocessor. Now you might be wondering why we are learning these
+
+35
+00:04:27,000 --> 00:04:33,920
+register codes? Well that will be answered in the next session where we actually will see the
+
+36
+00:04:33,920 --> 00:04:41,160
+formation of opcodes. So in this session we covered the topic register codes in 8085 microprocessor.
+
+37
+00:04:41,160 --> 00:04:48,400
+Alright people that will be all for this session. In the next session with the help of the register
+
+38
+00:04:48,400 --> 00:04:54,280
+codes we are going to learn how the opcodes are formed. So I hope to see you in the next one.
+
+39
+00:04:54,280 --> 00:04:56,200
+Thank you all for watching.
+

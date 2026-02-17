@@ -1,0 +1,95 @@
+Hey everyone, I hope you are safe and doing good.
+So in the series of learning C++ programming language, in the previous video we have seen
+what is vector of pairs, right?
+I hope that is clear to you guys because based on that only we will be discussing one coding
+exercise in this video, right?
+It's not tough, simple one.
+What is this exercise?
+Let's see.
+You are given a vector of size n which holds pair of integers, pair of integers, right?
+Now you have to calculate some of the second element of these pairs, second element of
+these pairs, right?
+It means 2 plus 10 plus minus 4.
+You have to calculate this thing, right?
+I hope you are getting the problem statement, right?
+And it's not tough.
+You have to just access the second element of the pairs within this vector, right?
+I hope you can do this.
+Now you have to pause the video and try this out.
+So let's create a new file and we are going to solve this now.
+So now first take the vector which is given vector of pair, not vector, it's vector of
+pair having integer value, both integer value, right?
+Okay, now let's suppose we have vector v and the values given are first is 1, 2, right?
+So how to access second element from these pairs?
+So obviously we have to trace the vector first.
+First element of the vector is 1, 2.
+This is first element having a pair, means pair means two values.
+This is second element of vector, means v of 0, at 0th index we have this pair, at one
+index we have this pair, at second index we have this pair.
+Every index we are having two values because we have a pair, right?
+Okay.
+Now with the help of four loops, let's trace this one first.
+First element, then second element of vector, then third element of vector.
+If we got the first element of the vector like one, two pair, then within that we can
+access this two.
+Dot second keyword we have, right?
+Dot first and dot second, this is how we are going to access elements of pair, right?
+So here let's take, first obviously we will take variable sum in which we are going to
+store the sum and let's initialize it with 0 so that it will not take any value.
+Simply we take a variable.
+This is what you can say traditional way of using for loop, like a variable initialize
+it with 0 and this i would be less than till vector size.
+So we have a function here, in vector dot size to calculate the size automatically it
+will calculate the size, then plus plus i or i plus plus.
+And within this you have to do what?
+You have to access now from V of i, from V of i, now V of 0 means this first element,
+but you have to access only two.
+So V of i dot second because one two is pair, first element of pair is one, second element
+is two.
+So dot second i want to access, right?
+So the second element of all the pairs and just add this two into sum.
+So sum equal to sum plus V of i dot second.
+I hope you got why I have written this line or we can simply write down if you use that
+short end operator then sum plus equal to V of i dot second, right?
+I hope it works.
+Okay, first obviously you have to now print that sum.
+So let's print simply sum and returns you, okay?
+Let's run this and see what output you are getting now, 8.
+So see 10 plus 2, 12 minus 4, it's 8, right?
+Okay, it's working fine.
+If you don't use this kind of loop we can use that range based for loop also, all right?
+For that what we will do?
+That is I guess very simple.
+Just write down this auto keyword auto and any variable name, suppose I am taking element
+and from which range, which container I am going to take the elements from V, from this
+vector V, right?
+So it means from vector V one by one all the elements would be stored in this variable.
+So first this one, two, this pair would be stored in this element.
+I mean in this variable, variable name is element or we can take n, any small name we
+can take n in this variable n, one, two.
+From this n I want to access second element of the pair because this one, two is pair
+because first element of the vector is pair, second element is also a pair, obviously it
+is vector of pairs, right?
+So this time what you can do, sum is equal to sum plus.
+Now from this n you have to access.
+Now in n we have this pair, one, two.
+So n dot second and semicolon, right?
+You know, no need to worry about the size and all like this.
+So I like this loop in this, you know range based for loop.
+Let's print sum and let's run this and see if we are getting same output or not.
+Yeah, we are getting it, right?
+I hope you have done this exercise, right?
+It's not so much stuff.
+So try out different, different exercises on the vectors, pairs and vector of pairs, right?
+In the next video we will see most probably nesting of vectors, like array of vectors
+and vector of vectors.
+What is the difference between these two things because these are very confusing, array of
+vectors and vector of vectors.
+So this thing we will be discussing in the next video, right?
+You please try out different, different exercises based on whatever topic we are going, we are
+covering in this, in this course because for me it's not possible to, you know, cover all
+the, or you know, discuss all the exercises on all the topics.
+One or two exercise I can discuss but I'll, I'm not trying to cover all the, you know,
+that concept or theory part in DT, right?
+But for now I guess that's it for this video.
+Now I'll see you in the next video, till then bye-bye, take care.

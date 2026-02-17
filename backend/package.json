@@ -1,0 +1,20 @@
+{
+  "name": "transcript-genius-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "body-parser": "^1.20.2",
+    "express": "^4.19.2",
+    "express-fileupload": "^1.4.2",
+    "fluent-ffmpeg": "^2.1.2",
+    "nodemon": "^3.0.1"
+  },
+  "scripts": {
+    "start": "nodemon ./server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

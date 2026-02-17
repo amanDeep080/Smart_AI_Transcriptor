@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:02,560
+Do you want to learn programming in a fun way?
+
+2
+00:00:02,560 --> 00:00:06,560
+And that too, the fastest growing language, which is Python.
+
+3
+00:00:06,560 --> 00:00:07,680
+So here we are.
+
+4
+00:00:07,680 --> 00:00:09,200
+Welcome to 30 School Learnings.
+
+5
+00:00:09,200 --> 00:00:10,400
+My name is Devan Reddy.
+
+6
+00:00:10,400 --> 00:00:14,960
+And in this series, you will learn Python language from start to end.
+
+7
+00:00:14,960 --> 00:00:17,840
+The only prerequisite here is your time.
+
+8
+00:00:17,840 --> 00:00:18,560
+Nothing else.
+
+9
+00:00:18,560 --> 00:00:21,680
+If you have not done programming before, that's completely fine.
+
+10
+00:00:21,680 --> 00:00:25,040
+Because in this series, we will start from scratch.
+
+11
+00:00:25,040 --> 00:00:26,880
+So you will understand the language fundamentals.
+
+12
+00:00:26,880 --> 00:00:29,280
+You will understand the syntax and not just that.
+
+13
+00:00:29,280 --> 00:00:31,760
+We will also focus on concepts.
+
+14
+00:00:31,760 --> 00:00:34,720
+So this Python series will be fun to learn.
+
+15
+00:00:34,720 --> 00:00:37,040
+And that too, it is freely available.
+
+16
+00:00:37,040 --> 00:00:40,240
+So you can learn the entire Python language for free.
+
+17
+00:00:40,240 --> 00:00:43,520
+When you're learning something online, you know, you may get bored
+
+18
+00:00:43,520 --> 00:00:46,160
+or you may get distracted, but don't worry.
+
+19
+00:00:46,160 --> 00:00:48,960
+In this series, I will try to make this session
+
+20
+00:00:48,960 --> 00:00:53,360
+as much as interesting as possible, maybe with the help of my presence,
+
+21
+00:00:53,360 --> 00:00:56,000
+maybe with the help of animations and different stuff.
+
+22
+00:00:56,000 --> 00:00:57,920
+So I hope you will enjoy this series,
+
+23
+00:00:57,920 --> 00:01:00,480
+but make sure that you subscribe the channel before going ahead
+
+24
+00:01:00,480 --> 00:01:01,840
+and also share with your friends.
+
+25
+00:01:01,840 --> 00:01:04,000
+Let everyone learn programming.
+
+26
+00:01:04,000 --> 00:01:05,360
+Welcome to the alien world, everyone.
+

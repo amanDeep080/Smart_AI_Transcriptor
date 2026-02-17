@@ -1,0 +1,53 @@
+start	end	text
+0	10840	All real life signals are analog in nature and at first sight it seems use of analog
+10840	16320	signal is much better as compared to digital signal because if we want digital signal we
+16320	21360	need to convert the analog signal by using analog to digital converter so there is cost
+21360	25760	involved we are investing money and thus we want something better.
+25760	31800	So in this presentation we will discuss the advantage of digital signal over analog signal.
+31800	36440	Digital signal is used in communication process to minimize the effect of noise.
+36440	42840	So basically we are going to focus how the noise is minimized by using the digital signal.
+42840	43840	What is noise?
+43840	47120	Noise is an unwanted signal that we don't want.
+47120	57880	Let me write this down noise is unwanted signal we have transmitter which is used to transmit
+57880	62240	the signal and we have receiver at the other end which is used to receive the signal.
+62240	66880	In order to transmit the signal we definitely require some channel some medium and in this
+66880	71360	case we have wired medium.
+71360	78120	First we will try to understand analog signal transmission of analog signal and the permissible
+78120	86520	range is 0 to 5 volts and let's say we want to transmit 2.5 volts.
+86520	99760	So let's see what we have 0 volts and this is 5 volts.
+99760	110960	At any time T1 we are sending 2.5 volts and in this channel a noise of 0.2 volts is added
+110960	112760	to this 2.5 volts.
+112760	124360	So at the receiver's end we will obtain the distorted signal 0.5.
+124360	130000	We don't have 2.5 volts at this end because noise of 0.2 volt is added.
+130000	138960	So we will have 2.7 volts and this 2.7 volt is considered to be correct because we are
+138960	145000	sending the analog signal and in case of analog signal the voltage can take any value within
+145000	146440	the given limit.
+146440	152800	It can take any value from 0 volt to 5 volt and 2.7 is definitely within this limit.
+152800	157560	So at the receiver's end we will consider the transmitted voltage equal to 2.7 but it
+157560	158720	is 2.5.
+158720	161680	So there is effect of noise in case of analog signal.
+161680	166800	We will consider the same scenario in case of digital signal and let's see what we have
+166800	176240	and we already know there are levels in digital signal and I want 4 levels from 0 to 5.
+176240	181600	So 5 I will divide by 4 and I will have 1.25.
+181600	193640	So let's see what we have on the transmitter's end, 0.
+193640	207320	Then we will have 1.25, 2.5, 3.75 and then 5 and we are transmitting 2.5 at any time
+207560	217920	and again a noise of 0.2 volt is added in this channel and on the receiver's side let's
+217920	230920	see what we have.
+230920	238920	Now on receiver's side we will have 2.5 plus 0.2 equals to 2.7 volts but you can clearly
+238920	243640	see we don't have the level equal to 2.7 volts.
+243640	249680	We have 2.5 and whenever there is a signal which is not equal to the level we always
+249680	254880	take the level below it, 2.7 then we have 2.5.
+254880	260560	So we will consider the transmitted signal equal to 2.5 and that's what we transmitted
+260680	264880	from the transmitter's end, we transmitted 2.5 and at the receiver's end again we are
+264880	266320	getting 2.5.
+266320	272520	So the effect of noise 0.2 volts is cancelled out in case of digital signal.
+272520	277640	Let's say this noise is more and it is equal to 1.3 volts.
+277640	283200	So we will have 2.5 plus 1.3 and it is equal to 3.8 volts.
+283200	289160	Now we will have 3.75 as the obtained signal on the receiver's end but the transmitted
+289160	290760	signal was 2.5.
+290760	295440	Finally we can say that digital signal is good for noise rejection when the value of
+295440	301320	noise is smaller but when value of noise is high we have to look for more advanced
+301320	302520	methods.
+302520	307200	So this is all for this presentation, we have few more advantages of digital signals over
+307200	308200	the analog.
+308200	311640	We will discuss these advantages in the next presentation, so see you in the next one.
